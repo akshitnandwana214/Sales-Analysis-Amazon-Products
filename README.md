@@ -1,3 +1,28 @@
-# Sales-Analysis-Amazon-Products
-Amazon Products Sales Analysis using Power BI
-Uploaded the Amazon Products Sales Analysis dashboard created using Power BI. This dashboard provides insights into YTD Sales, QTD Sales, Products Sold, YTD Reviews, monthly and weekly sales trends, product category performance, and top 5 products by sales and reviews.
+# Amazon Products Sales Analysis
+
+Amazon Products Sales Analysis Dashboard created using Power BI.
+
+## Dashboard Preview
+
+![Amazon Sales Dashboard](Amazon_Sales_Dashboard.png)
+
+## Key Performance Indicators
+
+- YTD Sales
+- QTD Sales
+- YTD Products Sold
+- YTD Reviews
+
+## Analysis
+
+- Monthly Sales Analysis
+- Weekly Sales Analysis
+- Product Category Performance
+- Top 5 Products by Sales
+- Top 5 Products by Reviews
+
+## Tools Used
+
+- Microsoft Power BI
+- Power Query
+- DAX
